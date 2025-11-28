@@ -1,0 +1,45 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data files (uncomment if you don't want to track large data files)
+# *.csv
+# *.xlsx
+# *.xls
+
+# Images (keep only essential ones)
+*.png
+*.jpg
+*.jpeg
+!subplot12.png
+!grid_12.png
+
+# PDF files
+*.pdf
+!Análisis_de_correlación_del_Index_of_Economic_Freedom_FINAL.pdf
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
